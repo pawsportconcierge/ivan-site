@@ -69,7 +69,7 @@
      <link id="gfonts"> без href ничего не грузит, href ставит скрипт. Результат: data-region на <html>,
      window.__pwRegion, localStorage pw-region (отладка). ?region=eu|us — переопределение для тестов.
      Та же логика региона — в скрипте согласия (инлайн главной и assets/site.js). -->
-<link id="gfonts" rel="stylesheet" data-href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@600&display=swap">
+<link id="gfonts" rel="stylesheet" data-href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <script>
 (function(){
   var q = /[?&]region=(eu|us)(&|$)/.exec(location.search), tz = '';
@@ -138,7 +138,10 @@ header :focus-visible,.hero :focus-visible,.cta-band :focus-visible,.svcdesk :fo
 
 /* ---------- header ---------- */
 header{background:var(--navy);color:var(--cream)}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px}
+/* padding по бокам — тот же clamp, что у .wrap: шапка стоит в одну линию с контентом.
+   До 12.12.2026 было `16px 0` — шорткат обнулял боковые отступы .wrap, и на экранах
+   ≤1460px логотип и кнопка прилипали к краю окна (на 1902 маскировалось центрированием). */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px clamp(24px,4vw,64px);gap:16px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand svg{flex:none}
 .brand-name{font-family:var(--serif);font-size:20px;letter-spacing:.2px}
@@ -672,6 +675,23 @@ footer{background:var(--navy-deep);color:#B3BDB0;padding:44px 0}
 .qc-facts li::before{content:"\2713";position:absolute;left:0;color:#C98A4B;font-family:var(--sans);font-weight:600}
 
 /* --- адаптация под большие мониторы: макет масштабируется целиком --- */
+/* ── МОБИЛЬНЫЙ HERO (12.12.2026): форма сразу под строкой Trustpilot ──────
+   На телефоне нет двух колонок, и порядок «вся левая колонка, потом форма» —
+   артефакт десктопной сетки: первое поле было на 1,5 экрана вниз. Обёртка левой
+   колонки растворяется (display:contents), дети получают order; структура
+   формы не тронута. Табло и полароид с пунктами уходят под форму. */
+@media (max-width:640px){
+  .hero-grid{gap:0;row-gap:0}
+  .hero-grid > div:first-child{display:contents}
+  .hero .eyebrow{order:1}
+  .hero h1{order:2}
+  .hero p.lead{order:3}
+  .hero-tp{order:4;justify-self:start}
+  #request{order:5;margin-top:28px}
+  .flapboard{order:6;margin-top:44px}
+  .hero-lower{order:7;margin-top:28px;gap:28px}
+  .hero-points{order:-1}
+}
 @media(min-width:1780px){body{zoom:1.12}}
 @media(min-width:2150px){body{zoom:1.32}}
 @media(min-width:2500px){body{zoom:1.52}}
@@ -1084,6 +1104,29 @@ body{background:#FFFFFF}
    Отдавать ширину главной кнопки под дубль соцссылки нельзя: в подвале
    та же иконка остаётся, на мобильных ничего не теряется. */
 @media(max-width:560px){.soc-head{display:none}}
+/* ── ШАПКА НА ТЕЛЕФОНЕ (12.12.2026): имя бренда и кнопка в одну строку ──────
+   До этого при <430px «Pawsport Concierge» ломалось на две строки, а кнопка —
+   на две, шапка вырастала до 105px и выглядела грубо. */
+@media(max-width:560px){
+  .nav{padding:11px clamp(24px,4vw,64px);gap:12px}
+  .brand{gap:9px}
+  .brand img{width:30px;height:auto}
+  .brand-name{font-size:17px;letter-spacing:0;white-space:nowrap}
+  .nav-right{gap:0}
+  .nav-right .btn{padding:9px 13px;font-size:12.5px;letter-spacing:0;white-space:nowrap;border-radius:3px}
+}
+@media(max-width:375px){
+  .brand img{width:26px}
+  .brand-name{font-size:15.5px}
+  .nav-right .btn{padding:8px 11px;font-size:12px}
+}
+@media(max-width:340px){
+  .nav{padding:10px 16px;gap:8px}
+  .brand{gap:7px}
+  .brand-name{font-size:14.5px}
+  .nav-right .btn{padding:7px 9px;font-size:11.5px}
+}
+
 .soc a{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;
   border-radius:6px;transition:background .25s,transform .25s cubic-bezier(.2,.7,.3,1)}
 .soc a:hover{background:rgba(246,241,228,.08);transform:translateY(-1px)}
@@ -1246,21 +1289,18 @@ body{background:#FFFFFF}
         </svg>
         </figure>
         <div class="hero-points">
-          <div><span class="hp-num">01</span><strong>Tell us the route</strong> &mdash; a named concierge replies with a plan and a fixed quote.</div>
+          <div><span class="hp-num">01</span><strong>Tell us the route</strong> &mdash; a plan and a fixed quote, the same day.</div>
           <div><span class="hp-num">02</span><strong>We clear every document</strong> &mdash; vet, government, airline. You watch the file fill up.</div>
           <div><span class="hp-num">03</span><strong>You fly</strong> &mdash; the final CLEARED lands before you leave for the airport.</div>
         </div>
       </div>
-      <p class="hero-bridge">Tell us your route &#8594; a named concierge replies the same day.</p>
+      <!-- Строка-мост «Tell us your route → …replies the same day» снята 12.12.2026:
+           дословно повторяла промис под кнопкой формы (третье «same day» на одном экране). -->
     </div>
 
-    <div class="tab-note" aria-hidden="true">
-        <span class="tab-note-txt">if you need<br>something else</span>
-        <svg class="tab-note-arr" viewBox="0 0 120 70" width="100" height="58">
-          <path d="M8 16 C 34 8, 62 14, 80 44" fill="none" stroke="#FF222E" stroke-width="5" stroke-linecap="round" filter="url(#stampWear)"/>
-          <path d="M85 28 L82 50 L63 41" fill="none" stroke="#FF222E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#stampWear)"/>
-        </svg>
-      </div>
+    <!-- Красная рукописная подсказка «if you need something else →» снята 12.12.2026:
+         ревью пяти потоков — единственный чисто-красный объект первого экрана, пятый шрифт,
+         уводил на вторичную вкладку. Правила .tab-note в CSS остались без разметки. -->
 
     <form class="file" id="request" autocomplete="on" novalidate>
       <div class="file-tabs" role="tablist" aria-label="Request type">
@@ -2496,10 +2536,16 @@ if (window.matchMedia('(max-width: 920px)').matches){
   }
   var idx = 0;
   setRoute(ROUTES[0]);
-  setInterval(function(){
+  /* 12.12.2026: один круг маршрутов (~17 с) — и табло замирает на MIA → MAD;
+     тронул форму — замирает сразу. Бесконечное перещёлкивание в 30px от поля FROM
+     дёргало взгляд всё время заполнения (ревью CRO/арт-директор). */
+  var loop = setInterval(function(){
     idx = (idx + 1) % ROUTES.length;
     setRoute(ROUTES[idx]);
+    if (idx === 0) clearInterval(loop);
   }, 3400);
+  var req = document.getElementById('request');
+  if (req) req.addEventListener('focusin', function(){ clearInterval(loop); }, {once:true});
 })();
 </script>
 

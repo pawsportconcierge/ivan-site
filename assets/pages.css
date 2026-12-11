@@ -62,7 +62,7 @@ header{background:var(--navy);color:var(--cream)}
    на главной: это читательская типографика статей, её не трогаем. Но в шапку
    1.65 протекал наследованием и делал имя бренда и кнопку на 1px выше, чем на
    главной. Гасим ровно в контейнере шапки — на текст страниц не влияет. */
-.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px;
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px clamp(24px,4vw,64px);gap:16px;
   line-height:1.6}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand-name{font-family:var(--serif);font-size:20px;letter-spacing:.2px}
@@ -274,6 +274,29 @@ footer{background:var(--navy-deep);color:#B3BDB0;padding:clamp(38px,4vw,56px) 0 
    имя бренда уезжает на две строки, а CTA-кнопка ужимается. В подвале те
    же иконки остаются, так что на мобильных ничего не теряется. */
 @media(max-width:560px){.soc-head{display:none}}
+/* ── ШАПКА НА ТЕЛЕФОНЕ (12.12.2026): имя бренда и кнопка в одну строку ──────
+   До этого при <430px «Pawsport Concierge» ломалось на две строки, а кнопка —
+   на две, шапка вырастала до 105px и выглядела грубо. */
+@media(max-width:560px){
+  .nav{padding:11px clamp(24px,4vw,64px);gap:12px}
+  .brand{gap:9px}
+  .brand img{width:30px;height:auto}
+  .brand-name{font-size:17px;letter-spacing:0;white-space:nowrap}
+  .nav-right{gap:0}
+  .nav-right .btn{padding:9px 13px;font-size:12.5px;letter-spacing:0;white-space:nowrap;border-radius:3px}
+}
+@media(max-width:375px){
+  .brand img{width:26px}
+  .brand-name{font-size:15.5px}
+  .nav-right .btn{padding:8px 11px;font-size:12px}
+}
+@media(max-width:340px){
+  .nav{padding:10px 16px;gap:8px}
+  .brand{gap:7px}
+  .brand-name{font-size:14.5px}
+  .nav-right .btn{padding:7px 9px;font-size:11.5px}
+}
+
 .soc a{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;
   border-radius:6px;transition:background .25s,transform .25s cubic-bezier(.2,.7,.3,1)}
 .soc a:hover{background:rgba(246,241,228,.08);transform:translateY(-1px)}
