@@ -634,6 +634,7 @@ footer{background:var(--navy-deep);color:#B3BDB0;padding:44px 0}
 
 /* --- ровные плитки каналов --- */
 .channels{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.channels-3{grid-template-columns:repeat(3,1fr)} /* плитки услуг; до 12.12 было inline-стилем и не уступало медиазапросу: на 375–390px «Dog walking» резалось многоточием */
 /* transition перечислен по свойствам, а НЕ transition:all. С `all` в переход
    попадал и visibility, который плитка наследует от панели вкладки
    (.panes>.file-body.off{visibility:hidden}). При переключении на OTHER
@@ -643,7 +644,8 @@ footer{background:var(--navy-deep);color:#B3BDB0;padding:44px 0}
    ВНИМАНИЕ: правило .chan .tile объявлено дважды (см. выше по файлу),
    это второе перекрывает первое. Дубль не трогали — отдельная задача. */
 .chan .tile{display:block;width:100%;min-height:44px;border:1px solid var(--line-strong);border-radius:3px;background:#fff;padding:11px 2px;text-align:center;font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.01em;color:var(--muted);transition:border-color .15s,background-color .15s,color .15s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:560px){.channels{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.channels,.channels-3{grid-template-columns:repeat(2,minmax(0,1fr))}.chan{min-width:0}}
+@media(max-width:340px){.chan .tile{font-size:11.5px;letter-spacing:0;padding:11px 0}}
 
 /* --- прямоугольный штамп CLEARED на полароиде --- */
 .passport .stamp-rect{position:absolute;top:-16px;right:-20px;width:auto;height:auto;transform:rotate(-9deg);border:2.5px solid var(--oxblood);color:var(--oxblood);padding:5px 12px 6px;text-align:center;background:rgba(251,248,240,.5);border-radius:3px;font-family:var(--mono)}
@@ -681,7 +683,8 @@ footer{background:var(--navy-deep);color:#B3BDB0;padding:44px 0}
    колонки растворяется (display:contents), дети получают order; структура
    формы не тронута. Табло и полароид с пунктами уходят под форму. */
 @media (max-width:640px){
-  .hero-grid{gap:0;row-gap:0}
+  .hero-grid{gap:0;row-gap:0;grid-template-columns:minmax(0,1fr)} /* minmax(0): на 320px min-content формы (305px) раздувал колонку шире .wrap, и всё hero уезжало на 9px вправо под overflow:hidden */
+  .file-body,.file .leg,.file .leg>*,.file .field,.file input,.file select,.file textarea{min-width:0}
   .hero-grid > div:first-child{display:contents}
   .hero .eyebrow{order:1}
   .hero h1{order:2}
@@ -1382,7 +1385,7 @@ body{background:#FFFFFF}
       <div class="file-body off" id="pane-else" role="tabpanel" aria-labelledby="ftab-else">
         <div class="field" role="group" aria-labelledby="svc-label">
           <span class="field-label" id="svc-label">What do you need?<span class="req" aria-hidden="true">*</span></span>
-          <div class="channels" style="grid-template-columns:repeat(3,1fr)">
+          <div class="channels channels-3">
             <label class="chan"><input type="checkbox" name="svc" value="Grooming"><span class="tile">Grooming</span></label>
             <label class="chan"><input type="checkbox" name="svc" value="Dog walking"><span class="tile">Dog walking</span></label>
             <label class="chan"><input type="checkbox" name="svc" value="Vet visit"><span class="tile">Vet visit</span></label>
