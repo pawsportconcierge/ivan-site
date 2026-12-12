@@ -465,7 +465,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,42px);col
 .fit-item p{color:var(--muted);font-size:14px}
 
 /* steps */
-.how{padding-top:0}
+.how{padding-top:56px} /* 12.12.2026: было 0, пока сверху стоял блок «What we prevent» со своим нижним отступом; теперь .how идёт сразу за линией отрыва после отзывов */
 .steps{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper)}
 .step{padding:30px 28px;border-right:1px solid var(--line)}
 .step:last-child{border-right:none}
@@ -1562,48 +1562,10 @@ body{background:#FFFFFF}
 </section>
 <div class="tear" aria-hidden="true"><span>PAWSPORT &middot; MIA</span></div>
 
-<section class="scope">
-  <div class="wrap">
-    <div class="kicker">What we prevent</div>
-    <h2 style="max-width:20ch">Everything that can stop your pet from flying &mdash; handled before it can.</h2>
-    <div style="margin-top:34px">
-      <div class="pr2 reveal">
-        <div class="pr2-cat">THE PAPERWORK CLOCK</div>
-        <div class="p-risk"><span class="pr-tag t-risk">&#10005; THE RISK</span><p>Your pet&rsquo;s travel papers expire in days, not weeks. One wrong date &mdash; and the trip dies before it starts.</p></div>
-        <div class="p-fix"><span class="pr-tag t-fix">&#10003; HANDLED</span><p>We run the calendar backwards from your flight. Every stamp lands inside its window &mdash; your trip happens.</p></div>
-      </div>
-      <div class="pr2 reveal" style="--d:.08s">
-        <div class="pr2-cat">BORDERS</div>
-        <div class="p-risk"><span class="pr-tag t-risk">&#10005; THE RISK</span><p>Every country plays by its own rulebook. Guess wrong &mdash; your dog waits it out in quarantine while you stand outside.</p></div>
-        <div class="p-fix"><span class="pr-tag t-fix">&#10003; HANDLED</span><p>Your route is cleared line by line before you book anything. Any country, any connection.</p></div>
-      </div>
-      <div class="pr2 reveal" style="--d:.16s">
-        <div class="pr2-cat">THE AIRLINE</div>
-        <div class="p-risk"><span class="pr-tag t-risk">&#10005; THE RISK</span><p>Airlines turn pets away at the counter &mdash; wrong crate, wrong breed, wrong form. Minutes before boarding.</p></div>
-        <div class="p-fix"><span class="pr-tag t-fix">&#10003; HANDLED</span><p>Approved in writing before you pay for a single ticket. Nothing left to argue at check-in.</p></div>
-      </div>
-      <div class="pr2 reveal" style="--d:.24s">
-        <div class="pr2-cat">DEPARTURE DAY</div>
-        <div class="p-risk"><span class="pr-tag t-risk">&#10005; THE RISK</span><p>Check-in is no place to dig through a bag for one missing paper &mdash; with a queue behind you and boarding already counting down.</p></div>
-        <div class="p-fix"><span class="pr-tag t-fix">&#10003; HANDLED</span><p>You hand the agent one folder, every page in the order they ask for it. Check-in takes minutes. Then you board.</p></div>
-      </div>
-    </div>
-    <div class="std reveal">
-      <picture><source type="image/webp" sizes="(max-width:920px) 92vw, 40vw"
-              srcset="assets/media/cabin-peek-720.webp 720w, assets/media/cabin-peek-1440.webp 1440w"><img class="std-img" src="assets/media/cabin-peek.jpg" alt="Small dog flying in cabin in an airline-approved carrier" width="2000" height="1116" loading="lazy"></picture>
-      <div class="std-body">
-        <p class="std-kicker">THE STANDARD</p>
-        <ul class="std-list">
-          <li>In cabin whenever the airline allows it &mdash; the cargo hold only as a last resort, agreed with you first.</li>
-          <li>Photo updates at every step of departure day.</li>
-          <li>One person answerable to you &mdash; by name, on your phone.</li>
-        </ul>
-        <div class="std-route">MIA &#8594; LHR &middot; PET IN CABIN</div>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="tear" aria-hidden="true"><span>PAWSPORT &middot; MIA</span></div>
+<!-- Блок «What we prevent» (Everything that can stop your pet from flying — четыре пары
+     RISK/HANDLED + «The standard» с фото cabin-peek) снят 12.12.2026 по решению Ивана и
+     переехал в блог: blog/what-can-stop-your-pet-from-flying.html. Разметка — в бэкапе
+     preview-hunt-club-v4.html.scopebak. CSS .scope/.pr2/.std остался без разметки. -->
 
 
 

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Рамка браузера под цвет шапки. Единый navy на всех страницах: замер
+     показал, что верхняя строка пикселей у всех шести — #1E3227, даже на
+     faq и terms с их отдельным CSS. Медиа-вариант для тёмной темы ОС не
+     ставим: тёмной темы у сайта нет, страница в обеих одинаковая. -->
+<meta name="theme-color" content="#1E3227">
+
+<title>What can stop your pet from flying | Pawsport</title>
+<meta name="description" content="Expired papers, the wrong rulebook, a no at the airline counter, a missing page at check-in. The four places a pet flight fails, and the order we clear them.">
+<link rel="canonical" href="https://www.pawsportconcierge.com/blog/what-can-stop-your-pet-from-flying.html">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.pawsportconcierge.com/blog/what-can-stop-your-pet-from-flying.html">
+<meta property="og:title" content="Four things that can stop your pet from flying — and when each one is settled">
+<meta property="og:description" content="Expired papers, the wrong rulebook, a no at the airline counter, a missing page at check-in. The four places a pet flight fails, and the order we clear them.">
+<meta property="og:image" content="https://www.pawsportconcierge.com/assets/media/og-article-what-stops.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A camel-colored dog stands on a luggage trolley with its front paws on a dark green travel crate, looking through a terminal window at an airliner at the gate; a green folder with a red paw stamp lies beside the crate.">
+<meta property="article:published_time" content="2026-12-12">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Регион и шрифты. EU (tz Europe/* и атлантические острова ЕС) — opt-in: Google Fonts
+     и аналитика только после согласия, до него системные шрифты; US — opt-out: шрифты сразу.
+     <link id="gfonts"> без href ничего не грузит, href ставит скрипт. Результат: data-region на <html>,
+     window.__pwRegion, localStorage pw-region (отладка). ?region=eu|us — переопределение для тестов.
+     Та же логика региона — в скрипте согласия (инлайн главной и assets/site.js). -->
+<link id="gfonts" rel="stylesheet" data-href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+(function(){
+  var q = /[?&]region=(eu|us)(&|$)/.exec(location.search), tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
+  var EU = ['Atlantic/Reykjavik','Atlantic/Canary','Atlantic/Madeira','Atlantic/Azores','Atlantic/Faroe'];
+  var region = q ? q[1] : ((tz.indexOf('Europe/') === 0 || EU.indexOf(tz) >= 0) ? 'eu' : 'us');
+  document.documentElement.setAttribute('data-region', region);
+  window.__pwRegion = region;
+  try { localStorage.setItem('pw-region', region); } catch(e){}
+  var consent = null; try { consent = localStorage.getItem('pw-consent'); } catch(e){}
+  window.__pwLoadFonts = function(){
+    if (window.__fontsLoaded) return; window.__fontsLoaded = true;
+    var l = document.getElementById('gfonts'); if (!l || !l.dataset.href) return;
+    [['https://fonts.googleapis.com', ''], ['https://fonts.gstatic.com', 'anonymous']].forEach(function(p){
+      var c = document.createElement('link'); c.rel = 'preconnect'; c.href = p[0]; if (p[1]) c.crossOrigin = p[1];
+      l.parentNode.insertBefore(c, l);
+    });
+    l.href = l.dataset.href;
+  };
+  if (region === 'us' || consent === 'all') window.__pwLoadFonts();
+})();
+</script>
+<link rel="stylesheet" href="../assets/pages.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Four things that can stop your pet from flying — and when each one is settled",
+  "description": "Expired papers, the wrong rulebook, a no at the airline counter, a missing page at check-in. The four places a pet flight fails, and the order we clear them.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.pawsportconcierge.com/blog/what-can-stop-your-pet-from-flying.html"
+  },
+  "image": "https://www.pawsportconcierge.com/assets/media/og-article-what-stops.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Pawsport Concierge desk",
+    "url": "https://www.pawsportconcierge.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pawsport Concierge",
+    "url": "https://www.pawsportconcierge.com",
+    "sameAs": [
+      "https://www.instagram.com/pawsportconcierge/",
+      "https://www.facebook.com/profile.php?id=61595442477528"
+    ],
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pawsportconcierge.com/assets/brand/logo-mark-cream.png"
+    }
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Pet travel documentation"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.pawsportconcierge.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.pawsportconcierge.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Four things that can stop your pet from flying — and when each one is settled"
+    }
+  ]
+}
+</script>
+
+<!-- GEO-задел: FAQPage помогает ассистентам цитировать ответы дословно.
+     Держать синхронно с видимым блоком .faq-block ниже. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why can a pet be turned away at check-in even when the papers are ready?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the airline checks against its own rulebook, not the country’s: crate size and type, breed and weight limits, the airline’s own form, and whether each document is still inside its validity window on the day of travel. That is why we get the route approved by the airline in writing before a ticket is paid for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does “cleared” mean in your process?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every document inside its window, the destination’s rules read line by line from the primary source, the airline’s written approval for your specific pet and crate, and one folder assembled in the order the agent will ask for it. The final CLEARED confirmation reaches you before you leave for the airport."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will my pet fly in the cabin or in the hold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the cabin whenever the airline allows it — that is always the first option. It depends on the airline, the route and your pet’s size. The hold is a last resort, and only after we have agreed it with you."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <img src="../assets/brand/logo-mark-cream.png" alt="" width="42" height="39">
+      <span class="brand-name">Pawsport Concierge</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="./" aria-current="page">Blog</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <nav class="nav-right" aria-label="Contact">
+      <a class="nav-phone" href="tel:+13059540956" data-track="call">(305)&thinsp;954&#8209;0956</a>
+
+      <!-- ── СОЦСЕТИ В ШАПКЕ (17.08) ───────────────────────────────────────
+           Приведено к главной: те же знаки, та же позиция между телефоном и
+           CTA, те же 44×44 и aria-label, метки header-варианта. id градиента
+           ig-grad-head, а не ig-grad — иначе столкнулся бы с подвалом.
+
+           ВНИМАНИЕ: на внутренних страницах нет ни GA4, ни Clarity, ни
+           обработчика [data-track] — метки лежат впрок и событий сейчас НЕ
+           дают. Когда на страницы приедет аналитика за куки-баннером,
+           заработают без правок здесь.
+           ─────────────────────────────────────────────────────────────── -->
+      <div class="soc soc-head">
+        <a href="https://www.instagram.com/pawsportconcierge/" target="_blank" rel="noopener"
+           aria-label="Pawsport Concierge on Instagram" data-track="instagram_header">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="ig-grad-head" cx="30%" cy="107%" r="150%">
+                <stop offset="0%" stop-color="#FDF497"/>
+                <stop offset="5%" stop-color="#FDF497"/>
+                <stop offset="45%" stop-color="#FD5949"/>
+                <stop offset="60%" stop-color="#D6249F"/>
+                <stop offset="90%" stop-color="#285AEB"/>
+              </radialGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="5.6" stroke="url(#ig-grad-head)" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.6" stroke="url(#ig-grad-head)" stroke-width="2"/>
+            <circle cx="17.6" cy="6.4" r="1.4" fill="url(#ig-grad-head)"/>
+          </svg>
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61595442477528" target="_blank" rel="noopener"
+           aria-label="Pawsport Concierge on Facebook" data-track="facebook_header">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+            <path fill="#FFFFFF" d="M16.5 15.5l.53-3.47h-3.33v-2.25c0-.95.47-1.87 1.96-1.87h1.51V4.96s-1.37-.24-2.69-.24c-2.74 0-4.53 1.66-4.53 4.67v2.64H6.9v3.47h3.05V24a12.1 12.1 0 003.75 0v-8.5h2.8z"/>
+          </svg>
+        </a>
+      </div>
+
+      <a class="btn" href="/#request">Plan my pet&rsquo;s flight</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs wrap" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="./">Blog</a></li>
+    <li aria-current="page">What can stop a pet flight</li>
+  </ol>
+</nav>
+
+<main id="main" tabindex="-1">
+  <article>
+    <div class="wrap article-head">
+      <div class="measure">
+        <p class="kicker">Paperwork</p>
+        <h1>Four things that can stop your pet from flying &mdash; and when each one is settled</h1>
+        <p class="article-meta">
+          <time datetime="2026-12-12">12 December 2026</time>
+          <span>Pawsport Concierge desk</span>
+        </p>
+        <p class="lede">Most pet flights that fail do not fail in the air. They fail at a desk &mdash; a vet&rsquo;s, a consulate&rsquo;s, an airline&rsquo;s, or the check-in counter. Here are the four places it happens, in the order they come up, and what has to be true for each one to be settled before you pay for a ticket.</p>
+
+        <!-- Обложка серии (Higgsfield, 12.12.2026, по двум прошлым обложкам как референсу):
+             пёс на багажной тележке у окна терминала. Исходник 2688×1520 → кадр 1672×941,
+             webp 720/1440, og 1200×630 центральным кропом. В деплое расширение станет .jpg. -->
+        <figure class="cover">
+          <picture>
+            <source type="image/webp" sizes="(max-width:820px) 92vw, 720px"
+                    srcset="../assets/media/article-what-stops-720.webp 720w,
+                            ../assets/media/article-what-stops-1440.webp 1440w">
+            <img src="../assets/media/article-what-stops.jpg" width="1672" height="941"
+                 alt="A camel-colored dog stands on a luggage trolley with its front paws on a dark green travel crate, looking through a terminal window at an airliner at the gate; a green folder with a red paw stamp lies beside the crate.">
+          </picture>
+          <figcaption>Departure day &middot; one folder, one crate, one plane at the gate</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="wrap article-body">
+      <div class="measure">
+
+        <h2>1. The paperwork clock</h2>
+        <p>Every document your pet needs is valid only inside its own window. A test done too early stops counting before the flight. A stamp collected too late arrives after the plane has gone. Some windows are measured in months, some in days, and they do not line up with each other on their own.</p>
+        <p>This is the quiet way a trip dies: nothing is refused, nobody says no, one date is simply wrong. By the time it is noticed, the flight is days away and the window cannot be reopened.</p>
+        <p>What settles it: the calendar is built backwards from the departure date, never forwards from today. Each appointment, test and endorsement gets a slot inside its own window, and the slots are checked against each other before the first one is booked. We wrote about the timing itself in <a href="how-early-to-start-pet-flight.html">how early to start</a>.</p>
+
+        <p class="pull">Nothing is refused, nobody says no &mdash; one date is simply wrong.</p>
+
+        <h2>2. Borders</h2>
+        <p>Every country plays by its own rulebook, and the rulebook is written for officials, not for travellers. A summary on a forum or an airline page is somebody&rsquo;s reading of it, often of an older version. Guess wrong, and the consequence lands on arrival: your dog waits it out in quarantine while you stand outside.</p>
+        <p>A connection can add a second rulebook. Some transit countries have their own conditions for an animal passing through, even one that never leaves the aircraft.</p>
+        <p>What settles it: the destination&rsquo;s requirements are read line by line from the primary source, for your species, your route and your dates, before anything is booked. Where three sources disagree, we go to the one that actually decides &mdash; <a href="conflicting-pet-travel-information.html">who that is, and for which question</a>, is its own article.</p>
+
+        <h2>3. The airline</h2>
+        <p>The border is not the last gate. Airlines turn pets away at the counter for reasons that have nothing to do with the country: the crate is the wrong type or an inch too tall, the breed or weight is outside the airline&rsquo;s own limit, the airline&rsquo;s form is missing, or a document that satisfied the consulate is a day outside the airline&rsquo;s window. It happens minutes before boarding, with a bag already checked.</p>
+        <p>What settles it: the airline approves your specific pet, crate and route in writing before you pay for a single ticket. Whether your pet travels in the cabin or in the hold is decided at this step, not at the counter. Nothing is left to argue at check-in.</p>
+
+        <h2>4. Departure day</h2>
+        <p>Check-in is no place to dig through a bag for one missing paper &mdash; with a queue behind you and boarding already counting down. Even a complete file can fail here if it is in the wrong order, or if one page is a copy where the agent wants an original.</p>
+        <p>What settles it: you hand the agent one folder, every page in the order they ask for it, originals where originals are required. Check-in takes minutes. Then you board.</p>
+
+        <h2>The standard we hold to</h2>
+        <ul>
+          <li>In cabin whenever the airline allows it &mdash; the cargo hold only as a last resort, agreed with you first.</li>
+          <li>Photo updates at every step of departure day.</li>
+          <li>One person answerable to you &mdash; by name, on your phone.</li>
+        </ul>
+
+        <h2>What this means before you book</h2>
+        <p>The four gates close in that order, and the first three are passed at a desk weeks before the flight. The cheapest moment to find a problem is before a ticket is paid for; the most expensive is at the counter.</p>
+        <p>You do not need to prepare anything to ask. Send the route, the approximate dates and what kind of pet is travelling. A named concierge replies the same day with a plan for your route and a fixed written quote &mdash; and if a date is not realistic, you hear that in the same reply.</p>
+
+        <div class="tear" aria-hidden="true"><span>PAWSPORT &middot; MIA</span></div>
+
+        <section class="faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions we get on this</h2>
+
+          <p class="faq-q">Why can a pet be turned away at check-in even when the papers are ready?</p>
+          <p>Because the airline checks against its own rulebook, not the country&rsquo;s: crate size and type, breed and weight limits, the airline&rsquo;s own form, and whether each document is still inside its validity window on the day of travel. That is why we get the route approved by the airline in writing before a ticket is paid for.</p>
+
+          <p class="faq-q">What does &ldquo;cleared&rdquo; mean in your process?</p>
+          <p>Every document inside its window, the destination&rsquo;s rules read line by line from the primary source, the airline&rsquo;s written approval for your specific pet and crate, and one folder assembled in the order the agent will ask for it. The final CLEARED confirmation reaches you before you leave for the airport.</p>
+
+          <p class="faq-q">Will my pet fly in the cabin or in the hold?</p>
+          <p>In the cabin whenever the airline allows it &mdash; that is always the first option. It depends on the airline, the route and your pet&rsquo;s size. The hold is a last resort, and only after we have agreed it with you.</p>
+        </section>
+
+      </div>
+    </div>
+  </article>
+</main>
+
+
+<div class="cta-band">
+  <div class="wrap inner">
+    <div>
+      <h2>Tell us your route.</h2>
+      <p>A named concierge replies the same day, 8am&ndash;10pm ET.</p>
+    </div>
+    <a class="btn" href="/#request">Plan my pet&rsquo;s flight</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot2">
+    <div class="f-col">
+      <img src="../assets/brand/logo-mark-cream.png" alt="Pawsport Concierge" class="f-logo" width="471" height="433" loading="lazy">
+      <span class="f-name">PAWSPORT CONCIERGE</span>
+      <span class="f-dim">Pet travel &amp; relocation &middot; Miami desk &middot; worldwide routes</span>
+      <span class="mono f-dim">EST. 2024</span>
+
+      <!-- ── СОЦСЕТИ ──────────────────────────────────────────────────────
+           Знаки официальные, под палитру сайта НЕ перекрашены — правила
+           Instagram и Meta это запрещают.
+
+           FACEBOOK ВКЛЮЧЁН (17.08): страница живая, ссылка стоит здесь и
+           вторым элементом в "sameAs" (JSON-LD в шапке документа). Адрес пока
+           технический — profile.php?id=…; когда у страницы появится @username,
+           поменять в обоих местах.
+           ─────────────────────────────────────────────────────────────── -->
+      <div class="soc">
+        <a href="https://www.instagram.com/pawsportconcierge/" target="_blank" rel="noopener"
+           aria-label="Pawsport Concierge on Instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
+                <stop offset="0%" stop-color="#FDF497"/>
+                <stop offset="5%" stop-color="#FDF497"/>
+                <stop offset="45%" stop-color="#FD5949"/>
+                <stop offset="60%" stop-color="#D6249F"/>
+                <stop offset="90%" stop-color="#285AEB"/>
+              </radialGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="5.6" stroke="url(#ig-grad)" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.6" stroke="url(#ig-grad)" stroke-width="2"/>
+            <circle cx="17.6" cy="6.4" r="1.4" fill="url(#ig-grad)"/>
+          </svg>
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61595442477528" target="_blank" rel="noopener"
+           aria-label="Pawsport Concierge on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+            <path fill="#FFFFFF" d="M16.5 15.5l.53-3.47h-3.33v-2.25c0-.95.47-1.87 1.96-1.87h1.51V4.96s-1.37-.24-2.69-.24c-2.74 0-4.53 1.66-4.53 4.67v2.64H6.9v3.47h3.05V24a12.1 12.1 0 003.75 0v-8.5h2.8z"/>
+          </svg>
+        </a>
+      </div>
+        <!-- ───────────────────────────────────────────────────────────────
+             TRUSTPILOT · пока ПРИГЛАШЕНИЕ, без рейтинга.
+             Звезда — официальный знак, отрисован инлайном: их виджет и скрипты
+             НЕ подключаем, иначе Trustpilot видел бы наших посетителей ещё до
+             куки-баннера. Тот же принцип, что с Instagram и Facebook.
+             Фирменный зелёный #00B67A сохранён: на navy подвала он даёт 6.11:1
+             при норме 3:1 для графики — замерено. Светлую плашку под звезду
+             ставить НЕЛЬЗЯ: на кремовом тот же зелёный даёт 2.34:1.
+             В sameAs Trustpilot намеренно не добавлен.
+             ─────────────────────────────────────────────────────────────── -->
+        <a class="tp" href="https://www.trustpilot.com/review/pawsportconcierge.com"
+           target="_blank" rel="noopener"
+           aria-label="Review us on Trustpilot — opens in a new tab" data-track="trustpilot_footer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg>
+          <span>Review us on Trustpilot</span>
+        </a>
+        <!-- ───────────────────────────────────────────────────────────────
+             TRUSTPILOT · РЕЙТИНГ СО ЗВЁЗДАМИ — УСЛОВИЕ СВЕРЕНО С ГЛАВНОЙ 02.09.
+             На 02.09: 6 отзывов, все пятизвёздочные, TrustScore сглажен до 4.2 —
+             малая выборка тянется к среднему по площадке. Поэтому цифры на сайте
+             нет, стоит факт «100% 5-star reviews».
+             УСЛОВИЕ ЗАМЕНЫ: включать, КОГДА TrustScore ≥4.5 ПРИ ≥10 отзывах.
+             Здесь раньше стояло «когда отзывов станет ≥5» — расхождение с
+             главной, где условие обновили 25.08. Шестой отзыв сделал старую
+             формулировку истинной: по ней рейтинг включили бы на 4.2.
+             ЧТОБЫ ВКЛЮЧИТЬ: раскрыть блок ниже, подставить [RATING] (например
+             4.9) и [COUNT] (число отзывов), затем удалить приглашение выше —
+             две трустпилотовские сущности рядом читаются как дубль.
+             Стоп-проверка сборки ловит [RATING] и [COUNT] ВНЕ комментариев:
+             пока блок закомментирован — сборка идёт, раскрыли и забыли
+             подставить — падает. Приём тот же, что был с Facebook.
+        <div class="tp-rating">
+          <span class="tp-stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg></span>
+          <span class="tp-num"><strong>[RATING]</strong> of 5 &middot; [COUNT] reviews on Trustpilot</span>
+        </div>
+             ─────────────────────────────────────────────────────────────── -->
+
+    </div>
+    <div class="f-col">
+      <span class="f-head">SITE</span>
+      <a href="/">Home</a>
+      <a href="../about.html">About us</a>
+      <a href="./">Blog</a>
+      <a href="../faq.html">FAQ</a>
+    </div>
+    <div class="f-col">
+      <span class="f-head">MIAMI DESK</span>
+      <a href="tel:+13059540956">(305) 954-0956</a>
+      <a href="https://wa.me/13059540956" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:hello@pawsportconcierge.com">hello@pawsportconcierge.com</a>
+      <span class="f-dim">8AM&ndash;10PM ET &middot; every day</span>
+    </div>
+  </div>
+  <div class="wrap f-bottom">
+    <span>&copy; 2026 Pawsport Concierge</span>
+    <span><a href="../faq.html">FAQ</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../privacy.html">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
