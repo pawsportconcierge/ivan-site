@@ -1257,11 +1257,11 @@ body{background:#FFFFFF}
            Звёзды золотые (решение Ивана 12.12), не зелёные Trustpilot: это наша графика
            оценки, а не их Star Rating; официальный логотип Trustpilot (зелёный) придёт
            отдельным файлом из Business Account.
-           Ссылка ведёт на блок отзывов ниже, не на Trustpilot: не уводим с сайта
-           рядом с формой. Внешняя ссылка — в самом блоке и в подвале. -->
-      <a class="hero-tp" href="#reviews" data-track="reviews_hero">
+           Ссылка ведёт прямо на профиль Trustpilot (решение Ивана 12.12, вопреки совету CRO
+           вести на #reviews). -->
+      <a class="hero-tp" href="https://www.trustpilot.com/review/pawsportconcierge.com" target="_blank" rel="noopener" data-track="trustpilot_hero">
         <span class="hero-tp-stars" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span>
-        <span><b>Loved on Trustpilot</b> &middot; <span class="tp-word">read the reviews</span></span>
+        <span><b>Loved on Trustpilot</b> &middot; <span class="tp-word">read the reviews</span><span class="sr-only"> (opens in a new tab)</span></span>
       </a>
       <!-- Табло декоративное: буквы перещёлкиваются каждые 3,4 с, и скринридер
            зачитывал случайные наборы букв. Маршруты как факт есть в тексте рядом
@@ -1521,7 +1521,7 @@ body{background:#FFFFFF}
      reviews-block-2026-12-11.md. Цитаты — ДОСЛОВНО с публичной страницы Trustpilot
      (coworkers/reviews.md, снимок 11.12): опечатки и строчное «i» авторов не правим,
      внутри цитаты сокращаем только многоточием; отброшенные первая/последняя фразы
-     отмечены в комментарии карточки. Имена авторов НЕ показываем (решение Ивана 12.12): подпись — «Trustpilot review · месяц год»; кто автор — в комментарии карточки.
+     отмечены в комментарии карточки. Имена авторов НЕ показываем (решение Ивана 12.12): подпись — «Review · месяц год» (слово Trustpilot в карточках не упоминаем — решение Ивана 12.12; источник назван в ссылке «Read all on Trustpilot»); кто автор — в комментарии карточки.
      Правило: отзыв исчез с Trustpilot или автор попросил — карточку снять в 72 часа.
      Разметку Review/aggregateRating в schema.org НЕ добавляем (санкции на домен).
      Логотип Trustpilot: по их brand guidelines при показе отзывов нужен логотип —
@@ -1531,7 +1531,7 @@ body{background:#FFFFFF}
 <section class="reviews" id="reviews" aria-labelledby="reviews-h">
   <div class="wrap">
     <div class="reviews-head">
-      <div class="kicker">Client reviews &middot; Trustpilot</div>
+      <div class="kicker">Client reviews</div>
       <h2 id="reviews-h" style="max-width:24ch;text-wrap:pretty">In their own words.</h2>
     </div>
     <ul class="reviews-list" tabindex="0" aria-label="Client reviews">
@@ -1539,19 +1539,19 @@ body{background:#FFFFFF}
         <!-- YV, 21.08.2026: пропущено одно предложение в середине (многоточие); хвост «I’m so grateful…» опущен -->
         <div class="review-meta"><span class="review-tag">Flight &middot; US <span aria-hidden="true">&#8594;</span><span class="sr-only">to</span> Italy</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
         <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;When i first decided to go with my dog to Italy from the US, i didn&rsquo;t even know where to begin! It was so overwhelming and people online were saying things that would contradict each other. &hellip; They helped me with every single document, told me which vet to go to and were even on the line while i was at the airport in case something would need troubleshooting!&rdquo;</p></blockquote>
-        <div class="review-by"><b>Trustpilot review</b> &middot; August 2026</div>
+        <div class="review-by"><b>Review</b> &middot; August 2026</div>
       </li>
       <li class="review reveal" style="--d:.2s">
         <!-- Elena L., 16.11.2026: опущены первая фраза «Amazing service!» и последняя «These company is the best!!» -->
         <div class="review-meta"><span class="review-tag">Travel &middot; round trip</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
         <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;Guided us through everything we needed not only before traveling but while traveling and on the way back. Super responsive, super attentive and take on whatever task you need.&rdquo;</p></blockquote>
-        <div class="review-by"><b>Trustpilot review</b> &middot; November 2026</div>
+        <div class="review-by"><b>Review</b> &middot; November 2026</div>
       </li>
       <li class="review reveal" style="--d:.35s">
         <!-- Vi, 25.08.2026: опущена последняя фраза «So grateful and will definitely be using…» -->
         <div class="review-meta"><span class="review-tag">Pet desk &middot; medicine pickup</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
         <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;I was so busy running errands before a trip and i reached out to pawsport concierge last minute to pick up my dogs medication and they were so quick to respond and managed to pick it up and deliver on the same day!!&rdquo;</p></blockquote>
-        <div class="review-by"><b>Trustpilot review</b> &middot; August 2026</div>
+        <div class="review-by"><b>Review</b> &middot; August 2026</div>
       </li>
     </ul>
     <div class="reviews-foot">
