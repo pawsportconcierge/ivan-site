@@ -1157,9 +1157,6 @@ body{background:#FFFFFF}
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
-<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
-  <symbol id="tp-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></symbol>
-</svg>
 
 <a class="skip" href="#main">Skip to main content</a>
 
@@ -1245,24 +1242,8 @@ body{background:#FFFFFF}
       <div class="eyebrow">Pet travel concierge · Miami</div>
       <h1>You just show up at the airport.</h1>
       <p class="lead">Everything between home and boarding — handled by one concierge you know by name. Any country, any airline. You take the trip. We take the bureaucracy.</p>
-      <!-- TRUSTPILOT в hero. Факт, а не рейтинг: все отзывы пятизвёздочные
-           (на 11.12.2026 — 7 отзывов, TrustScore 4.3; цифру TrustScore не показываем,
-           пока не ≥4.5 при ≥10 отзывах). Одна звезда-иконка, не пять: пять зелёных
-           звёзд рядом со словом Trustpilot читаются как их Star Rating 5.0, а он 4.3.
-           Счётчика на странице нет (Иван: «7 reviews» слабо; Trustpilot требует дату ИЛИ
-           счётчик — даты стоят на карточках). Утверждение «все пятизвёздочные» живёт
-           только здесь: сверять с Trustpilot 1-го числа каждого месяца.
-           Текст «Loved on Trustpilot · read the reviews» (выбор Ивана 12.12) — без цифр,
-           от новых отзывов не стареет; пять золотых звёзд остаются, пока все отзывы 5★.
-           Звёзды золотые (решение Ивана 12.12), не зелёные Trustpilot: это наша графика
-           оценки, а не их Star Rating; официальный логотип Trustpilot (зелёный) придёт
-           отдельным файлом из Business Account.
-           Ссылка ведёт прямо на профиль Trustpilot (решение Ивана 12.12, вопреки совету CRO
-           вести на #reviews). -->
-      <a class="hero-tp" href="https://www.trustpilot.com/review/pawsportconcierge.com" target="_blank" rel="noopener" data-track="trustpilot_hero">
-        <span class="hero-tp-stars" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span>
-        <span><b>Loved on Trustpilot</b> &middot; <span class="tp-word">read the reviews</span><span class="sr-only"> (opens in a new tab)</span></span>
-      </a>
+      <!-- Строка Trustpilot в hero снята 22.12.2026 по предупреждению Trustpilot
+           (misuse of brand: unofficial Star Rating). Разметка — в бэкапе .tpbak2. -->
       <!-- Табло декоративное: буквы перещёлкиваются каждые 3,4 с, и скринридер
            зачитывал случайные наборы букв. Маршруты как факт есть в тексте рядом
            («Any country, any airline») и в подвале, поэтому смысла не теряем. -->
@@ -1515,54 +1496,10 @@ body{background:#FFFFFF}
 
 
 <div class="ticker"><div class="ticker-view" aria-hidden="true"><div class="ticker-track"><span class="ticker-item"><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIA &#8594; MAD</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span class="clr">CLEARED</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>JFK &#8594; CDG</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>PAWSPORT CONCIERGE</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>LAX &#8594; GRU</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span class="clr">CLEARED</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIA &#8594; LHR</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIAMI DESK &#183; 8AM&#8211;10PM ET</span></span><span class="ticker-item"><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIA &#8594; MAD</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span class="clr">CLEARED</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>JFK &#8594; CDG</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>PAWSPORT CONCIERGE</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>LAX &#8594; GRU</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span class="clr">CLEARED</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIA &#8594; LHR</span><svg class="paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="8" rx="2.1" ry="2.9"/><ellipse cx="12" cy="6.4" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8" rx="2.1" ry="2.9"/><path d="M12 11c-3.2 0-6 2.5-6 5.3 0 1.6 1.2 2.7 2.8 2.7 1.1 0 2.1-.5 3.2-.5s2.1.5 3.2.5c1.6 0 2.8-1.1 2.8-2.7 0-2.8-2.8-5.3-6-5.3z"/></svg><span>MIAMI DESK &#183; 8AM&#8211;10PM ET</span></span></div></div><button type="button" class="ticker-toggle" id="ticker-toggle" aria-label="Pause the departures ticker"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg></button></div>
-<!-- ───────────────────────────────────────────────────────────────
-     ОТЗЫВЫ · заменили полосу доверия 11.12.2026 (решение Ивана), ревью пяти
-     потоков (CRO, копирайт, a11y, право, дизайн) — разбор coworkers/reports/
-     reviews-block-2026-12-11.md. Цитаты — ДОСЛОВНО с публичной страницы Trustpilot
-     (coworkers/reviews.md, снимок 11.12): опечатки и строчное «i» авторов не правим,
-     внутри цитаты сокращаем только многоточием; отброшенные первая/последняя фразы
-     отмечены в комментарии карточки. Имена авторов НЕ показываем (решение Ивана 12.12): подпись — «Review · месяц год» (слово Trustpilot в карточках не упоминаем — решение Ивана 12.12; источник назван в ссылке «Read all on Trustpilot»); кто автор — в комментарии карточки.
-     Правило: отзыв исчез с Trustpilot или автор попросил — карточку снять в 72 часа.
-     Разметку Review/aggregateRating в schema.org НЕ добавляем (санкции на домен).
-     Логотип Trustpilot: по их brand guidelines при показе отзывов нужен логотип —
-     берётся официальным SVG из Business Account → Brand assets (статичный файл,
-     не скрипт); пока не скачан — слово «Trustpilot» текстом.
-     ─────────────────────────────────────────────────────────────── -->
-<section class="reviews" id="reviews" aria-labelledby="reviews-h">
-  <div class="wrap">
-    <div class="reviews-head">
-      <div class="kicker">Client reviews</div>
-      <h2 id="reviews-h" style="max-width:24ch;text-wrap:pretty">In their own words.</h2>
-    </div>
-    <ul class="reviews-list" tabindex="0" aria-label="Client reviews">
-      <li class="review reveal" style="--d:.05s">
-        <!-- YV, 21.08.2026: пропущено одно предложение в середине (многоточие); хвост «I’m so grateful…» опущен -->
-        <div class="review-meta"><span class="review-tag">Flight &middot; US <span aria-hidden="true">&#8594;</span><span class="sr-only">to</span> Italy</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
-        <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;When i first decided to go with my dog to Italy from the US, i didn&rsquo;t even know where to begin! It was so overwhelming and people online were saying things that would contradict each other. &hellip; They helped me with every single document, told me which vet to go to and were even on the line while i was at the airport in case something would need troubleshooting!&rdquo;</p></blockquote>
-        <div class="review-by"><b>Review</b> &middot; August 2026</div>
-      </li>
-      <li class="review reveal" style="--d:.2s">
-        <!-- Elena L., 16.11.2026: опущены первая фраза «Amazing service!» и последняя «These company is the best!!» -->
-        <div class="review-meta"><span class="review-tag">Travel &middot; round trip</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
-        <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;Guided us through everything we needed not only before traveling but while traveling and on the way back. Super responsive, super attentive and take on whatever task you need.&rdquo;</p></blockquote>
-        <div class="review-by"><b>Review</b> &middot; November 2026</div>
-      </li>
-      <li class="review reveal" style="--d:.35s">
-        <!-- Vi, 25.08.2026: опущена последняя фраза «So grateful and will definitely be using…» -->
-        <div class="review-meta"><span class="review-tag">Pet desk &middot; medicine pickup</span><span class="review-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span></div>
-        <blockquote cite="https://www.trustpilot.com/review/pawsportconcierge.com"><p>&ldquo;I was so busy running errands before a trip and i reached out to pawsport concierge last minute to pick up my dogs medication and they were so quick to respond and managed to pick it up and deliver on the same day!!&rdquo;</p></blockquote>
-        <div class="review-by"><b>Review</b> &middot; August 2026</div>
-      </li>
-    </ul>
-    <div class="reviews-foot">
-      <a class="reviews-cta" href="#request" data-track="reviews_cta">Plan my pet&rsquo;s flight <span aria-hidden="true">&#8594;</span></a>
-      <a class="reviews-all" href="https://www.trustpilot.com/review/pawsportconcierge.com" target="_blank" rel="noopener" data-track="trustpilot_reviews">
-        <span class="reviews-all-stars" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#tp-star"/></svg></span>
-        <span>Read all on <span class="tp-word">Trustpilot</span><span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">&#8594;</span></span>
-      </a>
-    </div>
-  </div>
-</section>
+<!-- Блок отзывов «In their own words» (три цитаты с Trustpilot) снят 22.12.2026 по
+     предупреждению Trustpilot: показ их отзывов вне официального TrustBox = «scraping».
+     Разметка — в бэкапе preview-hunt-club-v4.html.tpbak2, цитаты — coworkers/reviews.md.
+     CSS .reviews/.review/.hero-tp оставлен без разметки. -->
 <div class="tear" aria-hidden="true"><span>PAWSPORT &middot; MIA</span></div>
 
 <!-- Блок «What we prevent» (Everything that can stop your pet from flying — четыре пары
@@ -1717,31 +1654,14 @@ body{background:#FFFFFF}
         <a class="tp" href="https://www.trustpilot.com/review/pawsportconcierge.com"
            target="_blank" rel="noopener"
            aria-label="Review us on Trustpilot — opens in a new tab" data-track="trustpilot_footer">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg>
           <span>Review us on Trustpilot</span>
         </a>
-        <!-- ───────────────────────────────────────────────────────────────
-             TRUSTPILOT · РЕЙТИНГ СО ЗВЁЗДАМИ — УСЛОВИЕ ОБНОВЛЕНО 25.08.
-             Сейчас 5 отзывов, все пятизвёздочные, но TrustScore сглажен до 4.1 —
-             малая выборка тянется к среднему по площадке. Поэтому цифра на
-             сайте не стоит, а в полосе доверия стоит факт: ★★★★★ 100% 5-star.
-             УСЛОВИЕ ЗАМЕНЫ: заменить звёзды+100% в полосе доверия на
-             «Rated X.X», КОГДА TrustScore ≥4.5 ПРИ ≥10 отзывах — раньше
-             нет смысла: одна случайная оценка просаживает цифру целиком.
-             ЧТОБЫ ВКЛЮЧИТЬ: раскрыть блок ниже, подставить [RATING] (например
-             4.7) и [COUNT] (число отзывов), затем удалить приглашение выше —
-             две трустпилотовские сущности рядом читаются как дубль.
-             А ВОТ ЧЕГО НЕЛЬЗЯ: aggregateRating/Review в schema.org по отзывам с
-             Trustpilot — Google запрещает размечать чужие отзывы как свои,
-             штраф — снятие всех рич-сниппетов с домена.
-             Стоп-проверка сборки ловит [RATING] и [COUNT] ВНЕ комментариев:
-             пока блок закомментирован — сборка идёт, раскрыли и забыли
-             подставить — падает. Приём тот же, что был с Facebook.
-        <div class="tp-rating">
-          <span class="tp-stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#00B67A" d="M12 1.9l2.94 6.44 7.06.63-5.32 4.7 1.56 6.9L12 16.9 5.76 20.57l1.56-6.9L2 8.97l7.06-.63z"/></svg></span>
-          <span class="tp-num"><strong>[RATING]</strong> of 5 &middot; [COUNT] reviews on Trustpilot</span>
-        </div>
-             ─────────────────────────────────────────────────────────────── -->
+                <!-- TRUSTPILOT · 22.12.2026: по предупреждению Trustpilot (Legal Brand Guidelines,
+             письмо от 22.12 после первого от 12.12) с сайта сняты ВСЕ их брендовые элементы:
+             зелёные звёзды, рейтинг, счётчик, цитаты отзывов. Оставлена только текстовая
+             ссылка на профиль без логотипа и звезды. Ничего из этого не возвращать и
+             официальный TrustBox не ставить без явного решения Ивана (внешний скрипт —
+             против правила сайта «ничего до куки-баннера»). -->
 
     </div>
     <div class="f-col">
