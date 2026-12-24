@@ -1709,6 +1709,7 @@ body{background:#FFFFFF}
 <script>
 const FORM_ENDPOINT = "https://formspree.io/f/xqpzzplq";
 const SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbxYcurepdPrNzFfFg8dp8MjYd6CmBwj4KYRwDoEZu4vvEMx9caq-ihSp4a1SW7DjE6w/exec"; /* Google Sheets CRM */
+const ERP_ENDPOINT = "https://erp.pawsportconcierge.com/api/site-request"; /* Pawsport ERP */
 
 /* ---- utm + referrer capture ---- */
 const qp = new URLSearchParams(location.search);
@@ -2276,6 +2277,15 @@ form.addEventListener('submit', async (e) => {
   if (SHEET_ENDPOINT){
     try {
       fetch(SHEET_ENDPOINT, {method:'POST', mode:'no-cors',
+        headers:{'Content-Type':'text/plain;charset=utf-8'},
+        body: JSON.stringify(data)});
+    } catch(e){}
+  }
+
+  /* ERP: копия заявки в Pawsport ERP (не блокирует отправку) */
+  if (ERP_ENDPOINT){
+    try {
+      fetch(ERP_ENDPOINT, {method:'POST', mode:'no-cors', keepalive:true,
         headers:{'Content-Type':'text/plain;charset=utf-8'},
         body: JSON.stringify(data)});
     } catch(e){}
